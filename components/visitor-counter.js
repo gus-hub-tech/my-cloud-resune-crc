@@ -1,5 +1,5 @@
 // Replace 'gustav-kiewiets-resume' with a unique key for your site
-fetch('https://5k7cocswwa.execute-api.af-south-1.amazonaws.com/visitorcount/my-cloud-resume-crc-lambda-function')
+fetch(process.env.API_GATEWAY_URL || 'API_GATEWAY_URL_NOT_SET')
     .then(res => res.json())
     .then(data => {
         // If using Lambda Proxy, parse the body

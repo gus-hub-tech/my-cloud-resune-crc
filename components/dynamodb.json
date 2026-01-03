@@ -8,7 +8,7 @@
                 "dynamodb:UpdateItem",
                 "dynamodb:Scan"
             ],
-            "Resource": "arn:aws:dynamodb:af-south-1:705001907888:table/VisitorCount"
+            "Resource": "arn:aws:dynamodb:${AWS_REGION}:${AWS_ACCOUNT_ID}:table/VisitorCount"
         }
     ]
 }
